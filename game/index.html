@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunpatch Hollow — a gardening game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #22301c; }
+  body { font-family: "Trebuchet MS", Verdana, sans-serif; color: #f4efe2; }
+  #wrap { max-width: 1280px; margin: 0 auto; padding: 12px; }
+  canvas { display: block; width: 100%; height: auto; border-radius: 12px;
+           box-shadow: 0 8px 30px rgba(0,0,0,0.45); background: #bfe8c9; cursor: pointer; }
+  h1 { font-size: 20px; margin: 12px 0 4px; }
+  p { font-size: 14px; line-height: 1.5; margin: 4px 0; color: #cfe8b8; }
+  p b { color: #ffd94d; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800"></canvas>
+  <h1>Sunpatch Hollow — 4 seasons, 12 crops, 4 upgrades</h1>
+  <p><b>How to play:</b> pick a seed from your seed inventory, plant it in an empty
+  plot, then water it with the watering can. Crops only grow on days their soil is
+  damp, and they pay best in their home season — watch the season calendar.
+  Harvest ripe crops, sell them for coins, and buy seeds and upgrades in the shop.
+  Reach <b>600 coins</b> by the end of Day 28 to win the Harvest Festival.</p>
+  <p>Mouse: click plots, tools and shop cards. Keyboard: <b>1</b> seed, <b>2</b> can,
+  <b>3</b> harvest, <b>Space</b> end day, <b>S</b> shop, <b>M</b> sound, <b>R</b> new year.</p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
